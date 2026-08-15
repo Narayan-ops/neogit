@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.exe
+web/node_modules/
+/neogit
+/server
